@@ -26,12 +26,13 @@ citation.
 - Found CO2 is the strongest single link to pH (correlation −0.72), then season.
 - Saved `data/clean.csv` for modelling.
 
-## Next
-
-**02 · Linear regression**
+**[02 · Linear regression](notebooks/02_linear_regression.ipynb)**
 - Split by date: train before 2023, test 2023 onwards (never random: readings 2 hours apart are near-copies).
-- Baseline: always guess the training average.
-- Add inputs step by step (season, sensors, CO2) and measure how much each improves the test error.
+- Compared a baseline (always guess the training average) with models adding inputs step by step.
+- Best model (all inputs): typical error **0.0135 pH** vs 0.0230 for the baseline, R² 0.54.
+- CO2 matters most by far; errors grow over the test period, worst in the latest sensor deployment.
+
+See **[RESULTS.md](RESULTS.md)** for the full results.
 
 ## Run it
 
